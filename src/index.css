@@ -106,6 +106,19 @@ body {
   font-weight: 600;
 }
 
+.route-picker__more {
+  display: block;
+  padding: 0.6rem 1rem;
+  border-top: 1px solid rgba(15, 23, 42, 0.1);
+  color: #334155;
+  font-size: 0.875rem;
+  text-decoration: none;
+}
+
+.route-picker__more:hover {
+  text-decoration: underline;
+}
+
 .route-distance-legend {
   position: fixed;
   left: 1rem;

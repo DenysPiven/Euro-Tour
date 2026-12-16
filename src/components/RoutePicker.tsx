@@ -26,6 +26,9 @@ export function RoutePicker({ routes, selectedId, onSelect }: RoutePickerProps) 
           </li>
         ))}
       </ul>
+      <a className="route-picker__more" href="https://denyspiven.github.io/Side-Projects/">
+        More projects
+      </a>
     </nav>
   );
 }
